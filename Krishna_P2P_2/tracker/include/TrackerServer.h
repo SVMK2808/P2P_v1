@@ -6,6 +6,7 @@
 #include <unordered_map>
 #include <thread>
 #include <mutex>
+#include <atomic>
 #include <netinet/in.h>
 #include "PeerInfo.h"
 #include "TrackerDatabase.h"

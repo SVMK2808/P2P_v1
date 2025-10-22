@@ -1,6 +1,7 @@
 #include "../include/TrackerServer.h"
 #include <iostream>
 #include <fstream>
+#include <algorithm>
 #include <unistd.h>
 #include <arpa/inet.h>
 
